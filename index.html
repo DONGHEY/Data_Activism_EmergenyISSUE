@@ -166,7 +166,7 @@
         </div>
         <div class="source-desc">
           <p>국립중앙의료원 응급의료기관 정보 조회 서비스. 병원별 실시간 병상·장비·중증질환 수용정보.</p>
-          <span class="source-count">전국 534개 · 서울 76개</span>
+          <span class="source-count">전국 534개 · 지도 원자료 76개</span>
         </div>
       </div>
       <div class="source-row">
@@ -231,7 +231,7 @@
     <div id="map"></div>
 
     <div class="chart-wrap" style="margin-top:3rem;">
-      <h3 class="chart-title">자치구별 응급의료기관 수</h3>
+      <h3 class="chart-title">자치구별 응급의료기관 수 · 서울 74곳</h3>
       <canvas id="districtChart" height="300"></canvas>
     </div>
   </div>
@@ -271,7 +271,7 @@
 
     <!-- 파트 A: 중증질환별 정보미공개율 -->
     <div class="analysis-block">
-      <h3 class="analysis-subtitle">중증질환별 수용정보 공개 현황 <span class="badge">서울 76개 응급의료기관</span></h3>
+      <h3 class="analysis-subtitle">중증질환별 수용정보 공개 현황 <span class="badge">조사 원자료 기준 · 항목별 집계</span></h3>
       <p class="analysis-desc">Y(수용 가능) / N(불가) / 미공개(NaN) 비율. 미공개는 수용불가가 아니라 정보를 알 수 없는 상태다.</p>
       <div class="chart-wrap">
         <canvas id="capacityChart"></canvas>
@@ -872,7 +872,7 @@
           <span class="dl-size">20 KB</span>
         </div>
         <p class="dl-name">서울 응급의료기관 현황</p>
-        <p class="dl-desc">서울 76개 응급의료기관의 위치(위경도), 등급, 가용 병상 수. Leaflet 지도의 원본 데이터.</p>
+        <p class="dl-desc">조사 당시 76개 기관의 위치와 등급, 가용 병상 수. 지도와 자치구 집계는 서울 외 2곳을 제외한 74곳 기준입니다.</p>
         <div class="dl-actions">
           <a class="dl-btn dl-btn-primary" href="data/er_map.json" download="er_map.json">다운로드</a>
           <a class="dl-btn dl-btn-ghost" href="data/er_map.json" target="_blank">브라우저에서 보기</a>
@@ -1007,7 +1007,7 @@
   </div>
 </footer>
 
-<script src="js/map.js"></script>
+<script src="js/map.js?v=seoul-20261214"></script>
 <script src="js/charts.js"></script>
 </body>
 </html>
